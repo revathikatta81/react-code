@@ -21,6 +21,8 @@ export default function App() {
     age="33"
     gender="male" 
     specialization="lungs"/> */}
+    {/*DoctorLogic */}
+    
     
     </div>
   )
